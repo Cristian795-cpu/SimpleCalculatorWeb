@@ -1,0 +1,316 @@
+:root {
+    --color-light-green: rgb(226, 255, 255);
+    --color-dark-green: #0CABA8;
+    --color-white: rgb(255, 255, 255);
+    --color-gray: rgb(223, 223, 223);
+    --color-text: #10454F;
+    --color-operator: #9cfffd;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    height: 100vh;
+
+}
+
+.calculadora {
+    width: 360px;
+    height: 100vh;
+    background-color: aqua;
+}
+
+.pantalla {
+    width: 360px;
+    height: 260px;
+    background-color: var(--color-light-green);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:flex-end;
+}
+
+input, .respuesta {
+    margin-right: 25px;
+}
+
+input {
+    width: 300px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 35px;
+    border: none;
+    text-align: end;
+    background-color: var(--color-light-green);
+    color: var(--color-text);
+}
+
+input:focus {
+    outline: none;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.text::-webkit-inner-spin-button,
+.text::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.text {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+
+.cuerpo {
+    width: 360px;
+    height: 500px;
+    background-color: var(--color-white);
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    grid-template-columns: repeat(4, 90px);
+    grid-template-rows: repeat(5, 90px);
+}
+
+.operador, .numero, #resultado {
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    font-size: 25px;
+    border: none;
+}
+
+.operador {
+    background-color: var(--color-light-green);
+    transition: background 0.3s ease;
+}
+
+.operador:hover {
+    background-color: var(--color-operator);
+}
+
+.numero {
+    background-color: var(--color-white); 
+    transition: background 0.3s ease;
+}
+
+.numero:hover {
+    background-color: var(--color-gray);
+}
+
+#resultado {
+    background-color: var(--color-dark-green);
+    color: var(--color-white);
+    transition: background 0.3s ease;
+}
+
+#resultado:hover {
+    background-color: var(--color-text);
+    color: var(--color-gray);
+}
+
+#btn-none {
+    visibility: hidden; 
+}
+
+
+@media (min-width: 100px) and (max-width: 360px) {
+    body{
+        height: 100vh;
+    }
+
+    .calculadora {
+        width: 100%;
+        height: 100vh;
+    }
+
+    .pantalla {
+        width: 100%;
+        height: 260px;
+        background-color: var(--color-light-green);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-end;
+
+    }
+
+    .cuerpo {
+        width: 100%;
+        height: calc(100vh - 260px);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        gap: 10px;
+        padding: 10px;
+        box-sizing: border-box;
+        align-content: center;
+
+    }
+
+    .operador, .numero, #resultado {
+        width: 70px;
+        height: 70px;
+        border-radius: 100%;
+    }
+}
+
+@media (min-width: 361px) and (max-width: 550px) {
+    body{
+        height: 100vh;
+    }
+
+    .calculadora {
+        width: 100%;
+        height: 100vh;
+    }
+
+    .pantalla {
+        width: 100%;
+        height: 260px;
+        background-color: var(--color-light-green);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-end;
+
+    }
+
+    .cuerpo {
+        width: 100%;
+        height: calc(100vh - 260px);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        gap: 10px;
+        padding: 10px;
+        box-sizing: border-box;
+        align-content: center;
+
+    }
+
+    .operador, .numero, #resultado {
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+    }
+}
+
+
+@media (min-width: 551px) and (max-width: 800px) {
+
+    body{
+        height: 100vh;
+    }
+
+    .calculadora {
+        width: 100%;
+        height: 100vh;
+    }
+
+    .pantalla {
+        width: 100%;
+        height: 260px;
+    }
+
+    .cuerpo {
+        width: 100%;
+        height: calc(100vh - 260px);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        gap: 10px;
+        padding: 5px;
+        box-sizing: border-box;
+        align-content: center;
+
+    }
+
+    .operador, .numero, #resultado {
+        width: 100px;
+        height: 50px;
+        border-radius: 30px;
+    }
+}
+
+@media (min-width: 801px) and (max-width: 1280px) {
+
+    body{
+        height: 100vh;
+    }
+
+    .calculadora {
+        width: 100%;
+        height: 100vh;
+    }
+
+    .pantalla {
+        width: 100%;
+        height: 260px;
+    }
+
+    .cuerpo {
+        width: 100%;
+        height: calc(100vh - 260px);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        gap: 10px;
+        padding: 5px;
+        box-sizing: border-box;
+        align-content: center;
+
+    }
+
+    .operador, .numero, #resultado {
+        width: 100px;
+        height: 60px;
+        border-radius: 50px;
+    }
+}
+
+@media (min-width: 1281px) and (max-width: 100vw)  {
+    body{
+        height: 100vh;
+    }
+
+    .calculadora {
+        width: 100%;
+        height: 100vh;
+    }
+
+    .pantalla {
+        width: 100%;
+        height: 260px;
+    }
+
+    .cuerpo {
+        width: 100%;
+        height: calc(100vh - 260px);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        gap: 10px;
+        padding: 5px;
+        box-sizing: border-box;
+        align-content: center;
+
+    }
+
+    .operador, .numero, #resultado {
+        width: 270px;
+        height: 100px;
+        border-radius: 50px;
+    }
+}

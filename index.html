@@ -3,15 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora</title>
 </head>
 <body>
 
     <div class="calculadora">
-        <div class="pantalla"></div>
-        
-            <input type="text">
+        <div class="pantalla">
+            <input type="number" class="text">
             <h1 class="respuesta">Respuesta</h1>
+        </div>
+        
+            
         <div class="cuerpo">
             <button class="operador">C</button>
             <button class="operador">D</button>
@@ -30,9 +33,9 @@
             <button class="numero">3</button>
             <button class="operador">+</button>
             <button class="numero">0</button>
-            <button class="operador">.</button>
-            <button class="numero"></button>
-            <button class="operador">=</button>
+            <button class="numero">.</button>
+            <button class="numero" id="btn-none"></button>
+            <button id="resultado">=</button>
         </div>
     </div>
     

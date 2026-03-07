@@ -2,8 +2,6 @@
 
 Una calculadora web moderna, responsive y completamente funcional desarrollada con HTML, CSS y JavaScript vanilla. Diseñada con una interfaz limpia y amigable, ideal para operaciones matemáticas básicas.
 
-![Calculadora Preview](https://cristian795-cpu.github.io/SimpleCalculatorWeb/)
-
 ## 📋 Características
 
 - **Operaciones básicas**: Suma, resta, multiplicación y división

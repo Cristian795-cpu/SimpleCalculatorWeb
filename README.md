@@ -2,7 +2,7 @@
 
 Una calculadora web moderna, responsive y completamente funcional desarrollada con HTML, CSS y JavaScript vanilla. Diseñada con una interfaz limpia y amigable, ideal para operaciones matemáticas básicas.
 
-![Calculadora Preview](https://via.placeholder.com/400x650/0CABA8/ffffff?text=Calculadora+Preview)
+![Calculadora Preview](https://cristian795-cpu.github.io/SimpleCalculatorWeb/)
 
 ## 📋 Características
 
